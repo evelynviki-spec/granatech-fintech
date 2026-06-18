@@ -1,0 +1,188 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>GRANATECH - Meus Gastos</title>
+
+<script src="https://cdn.tailwindcss.com"></script>
+
+<link rel="stylesheet" href="style.css">
+</head>
+
+<body class="bg-gray-100">
+
+<div class="flex min-h-screen">
+
+    <!-- MENU -->
+    <aside class="sidebar">
+
+        <div class="logo-area">
+            <h1>GRANATECH</h1>
+            <p>Controle Financeiro</p>
+        </div>
+
+        <nav>
+
+            <a href="#" class="menu-link">
+                Início
+            </a>
+
+            <a href="#" class="menu-link active">
+                Meus Gastos
+            </a>
+
+            <a href="#" class="menu-link">
+                Categorias
+            </a>
+
+            <a href="#" class="menu-link">
+                Resumo Mensal
+            </a>
+
+        </nav>
+
+    </aside>
+
+    <!-- CONTEÚDO -->
+    <main class="flex-1 p-6">
+
+        <!-- TOPO -->
+        <div class="topo">
+
+            <div>
+                <h2 class="titulo">
+                    Meus Gastos
+                </h2>
+
+                <p class="subtitulo">
+                    Gerencie suas despesas de forma simples
+                </p>
+            </div>
+
+            <button class="novo-btn">
+                + Novo Gasto
+            </button>
+
+        </div>
+
+        <!-- CARDS -->
+        <div class="grid md:grid-cols-3 gap-4 mb-8">
+
+            <div class="card-resumo">
+                <h3>Total do Mês</h3>
+                <p>R$ 1.845,90</p>
+            </div>
+
+            <div class="card-resumo">
+                <h3>Maior Categoria</h3>
+                <p>Alimentação</p>
+            </div>
+
+            <div class="card-resumo">
+                <h3>Quantidade</h3>
+                <p>18 Gastos</p>
+            </div>
+
+        </div>
+
+        <!-- FILTROS -->
+        <div class="caixa">
+
+            <div class="grid md:grid-cols-3 gap-4">
+
+                <input
+                    type="text"
+                    placeholder="Pesquisar gasto..."
+                    class="campo">
+
+                <select class="campo">
+
+                    <option>Todas Categorias</option>
+                    <option>Alimentação</option>
+                    <option>Transporte</option>
+                    <option>Moradia</option>
+                    <option>Lazer</option>
+
+                </select>
+
+                <input
+                    type="date"
+                    class="campo">
+
+            </div>
+
+        </div>
+
+        <!-- TABELA -->
+        <div class="caixa mt-6 overflow-x-auto">
+
+            <table>
+
+                <thead>
+
+                    <tr>
+                        <th>Data</th>
+                        <th>Categoria</th>
+                        <th>Descrição</th>
+                        <th>Valor</th>
+                        <th>Status</th>
+                    </tr>
+
+                </thead>
+
+                <tbody>
+
+                    <tr>
+                        <td>01/06/2026</td>
+                        <td>Alimentação</td>
+                        <td>Mercado Extra</td>
+                        <td>R$ 230,00</td>
+                        <td>Pago</td>
+                    </tr>
+
+                    <tr>
+                        <td>05/06/2026</td>
+                        <td>Transporte</td>
+                        <td>Uber</td>
+                        <td>R$ 42,00</td>
+                        <td>Pago</td>
+                    </tr>
+
+                    <tr>
+                        <td>08/06/2026</td>
+                        <td>Lazer</td>
+                        <td>Netflix</td>
+                        <td>R$ 39,90</td>
+                        <td>Pago</td>
+                    </tr>
+
+                    <tr>
+                        <td>10/06/2026</td>
+                        <td>Moradia</td>
+                        <td>Conta de Luz</td>
+                        <td>R$ 180,00</td>
+                        <td>Pendente</td>
+                    </tr>
+
+                    <tr>
+                        <td>12/06/2026</td>
+                        <td>Saúde</td>
+                        <td>Farmácia</td>
+                        <td>R$ 75,00</td>
+                        <td>Pago</td>
+                    </tr>
+
+                </tbody>
+
+            </table>
+
+        </div>
+
+    </main>
+
+</div>
+
+</body>
+</html>
